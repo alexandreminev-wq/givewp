@@ -1,0 +1,4 @@
+significance: minor
+type: added
+entry: Added an optional shared stylesheet package for GiveWP admin screens, off by default and enabled with the givewp_shared_styles option.
+timestamp: 2026-12-01T09:00:00.000Z

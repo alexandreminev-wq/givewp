@@ -256,6 +256,7 @@ final class Give
         Give\ThirdPartySupport\Elementor\ServiceProvider::class,
         Give\MCP\ServiceProvider::class,
         Give\VendorOverrides\Harbor\HarborServiceProvider::class,
+        Give\SharedStyles\ServiceProvider::class,
     ];
 
     /**
