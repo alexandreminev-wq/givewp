@@ -1,2 +1,9 @@
 body.uc-themed {
+  --givewp-spacing-1: var(--uc-space-50);
+  --givewp-spacing-2: var(--uc-space-100);
+  --givewp-spacing-3: var(--uc-space-150);
+  --givewp-spacing-4: var(--uc-space-200);
+  --givewp-spacing-5: var(--uc-space-250);
+  --givewp-spacing-6: var(--uc-space-300);
+  --givewp-spacing-7: var(--uc-space-350);
 }
